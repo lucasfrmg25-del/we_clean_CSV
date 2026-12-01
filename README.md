@@ -1,9 +1,12 @@
-# We Clean .CSV 🧹
+# We Clean .CSV | Limpeza de Dados
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2.x-150458?logo=pandas&logoColor=white)
-![Status](https://img.shields.io/badge/status-v1.0-success)
-![License](https://img.shields.io/badge/license-Portfolio-lightgrey)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-059669?style=for-the-badge)
+
+**EN:** Interactive terminal tool for CSV profiling, missing values, duplicates, text normalization and export.
+
+---
 
 Projeto em **Python + Pandas** para diagnóstico, limpeza assistida e exportação de arquivos CSV diretamente pelo terminal.
 
