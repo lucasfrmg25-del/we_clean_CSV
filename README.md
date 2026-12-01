@@ -1,9 +1,5 @@
 # We Clean .CSV | Limpeza de Dados
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Data Quality](https://img.shields.io/badge/Data%20Quality-059669?style=for-the-badge)
-
 **EN:** Interactive terminal tool for CSV profiling, missing values, duplicates, text normalization and export.
 
 ---
@@ -44,7 +40,10 @@ A proposta é permitir que qualquer pessoa carregue um arquivo CSV, visualize ra
 - Histórico das ações realizadas
 - Exportação do CSV tratado
 
-## 🧰 Tecnologias
+## Tech Stack | Tecnologias e ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 - Python 3
 - Pandas
